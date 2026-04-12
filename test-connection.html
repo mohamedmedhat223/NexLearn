@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Connection Test</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        button { padding: 10px 20px; margin: 5px; cursor: pointer; }
+        .success { color: green; }
+        .error { color: red; }
+        pre { background: #f0f0f0; padding: 10px; overflow: auto; }
+    </style>
+</head>
+<body>
+    <h1>🔌 API Connection Test</h1>
+    <p>Server must be running on: <strong>http://localhost:3000</strong></p>
+
+    <button onclick="testConnection()">Test Connection</button>
+    <button onclick="testChat()">Test /api/chat</button>
+    <button onclick="checkHealth()">Check Health</button>
+
+    <h3>Result:</h3>
+    <pre id="result">Click a button above...</pre>
+
+    <script>
+        const resultDiv = document.getElementById('result');
+
+        function log(msg) {
+            resultDiv.textContent += msg + '\n';
+        }
+
+        async function testConnection() {
+            resultDiv.textContent = '';
+            log('🧪 Testing /api/test...');
+
+            try {
+                const response = await fetch('http://localhost:3000/api/test', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        message: 'Hello from test',
+                        lessonTitle: 'Test Lesson'
+                    })
+                });
+
+                log('✅ Status: ' + response.status);
+                const data = await response.json();
+                log('✅ Response: ' + JSON.stringify(data, null, 2));
+
+            } catch (error) {
+                log('❌ ERROR: ' + error.message);
+                log('\n💡 Check if server is running: npm start');
+                log('💡 Make sure you\'re on http://localhost:3000');
+            }
+        }
+
+        async function testChat() {
+            resultDiv.textContent = '';
+            log('🤖 Testing /api/chat...');
+
+            try {
+                const response = await fetch('http://localhost:3000/api/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        message: 'What is JavaScript?',
+                        courseTitle: 'JavaScript Basics',
+                        lessonTitle: 'Introduction',
+                        lessonDescription: 'Intro to JS',
+                        language: 'english'
+                    })
+                });
+
+                log('✅ Status: ' + response.status);
+                const data = await response.json();
+                log('✅ Response: ' + JSON.stringify(data, null, 2));
+
+            } catch (error) {
+                log('❌ ERROR: ' + error.message);
+            }
+        }
+
+        async function checkHealth() {
+            resultDiv.textContent = '';
+            log('🏥 Checking /api/health...');
+
+            try {
+                const response = await fetch('http://localhost:3000/api/health');
+                log('✅ Status: ' + response.status);
+                const data = await response.json();
+                log('✅ Response: ' + JSON.stringify(data, null, 2));
+
+            } catch (error) {
+                log('❌ ERROR: ' + error.message);
+            }
+        }
+    </script>
+</body>
+</html>

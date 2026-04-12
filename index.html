@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexLearn - Online Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Main App Container -->
+    <div id="app"></div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- AI Chat Widget -->
+    <div id="ai-chat-widget" class="ai-chat-widget">
+        <button class="chat-toggle-btn" id="chat-toggle-btn" onclick="toggleChat()">
+            <i class="fas fa-robot"></i>
+            <span class="chat-notification" id="chat-notification"></span>
+        </button>
+        <div class="chat-container" id="chat-container">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h4 id="chat-title">Lesson AI Assistant</h4>
+                        <span class="chat-context" id="chat-context">Ready to help</span>
+                    </div>
+                </div>
+                <div class="chat-header-actions">
+                    <button class="chat-action-btn" onclick="clearChat()" title="Clear chat">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                    <button class="chat-action-btn" onclick="toggleChat()" title="Close">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Smart Action Buttons -->
+            <div class="chat-smart-actions" id="chat-smart-actions">
+                <button class="smart-action-btn" onclick="sendSmartPrompt('explain_simple')">
+                    <i class="fas fa-child"></i>
+                    <span>Explain like I'm 5</span>
+                </button>
+                <button class="smart-action-btn" onclick="sendSmartPrompt('summarize')">
+                    <i class="fas fa-compress-alt"></i>
+                    <span>Summarize Lesson</span>
+                </button>
+                <button class="smart-action-btn" onclick="sendSmartPrompt('key_points')">
+                    <i class="fas fa-key"></i>
+                    <span>Key Points</span>
+                </button>
+            </div>
+            
+            <div class="chat-messages" id="chat-messages"></div>
+            <div class="chat-input-area">
+                <div class="chat-typing" id="chat-typing">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="quick-actions" id="quick-actions">
+                    <button class="quick-action-chip" onclick="sendQuickChip('مش فاهم')">مش فاهم</button>
+                    <button class="quick-action-chip" onclick="sendQuickChip('مثال')">مثال</button>
+                    <button class="quick-action-chip" onclick="sendQuickChip('لخص')">لخص</button>
+                    <button class="quick-action-chip" onclick="sendQuickChip('صعب')">صعب</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" 
+                           class="chat-input" 
+                           id="chat-input" 
+                           placeholder="Ask about this lesson..."
+                           onkeypress="handleChatKeypress(event)">
+                    <button class="chat-send-btn" onclick="sendChatMessage()">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
