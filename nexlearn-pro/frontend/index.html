@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexLearn Pro - AI-Powered Learning Platform</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="app.navigate('home')">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">NexLearn Pro</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#" onclick="app.navigate('home')">Home</a>
+                <a href="#" onclick="app.navigate('tracks')">Tracks</a>
+                <a href="#" onclick="app.navigate('courses')">Courses</a>
+            </div>
+            
+            <div class="nav-actions">
+                <div class="user-info" id="userInfo" style="display: none;">
+                    <span class="xp-badge" id="userXpBadge">
+                        <span class="xp-icon">⚡</span>
+                        <span id="userLevel">Lvl 1</span>
+                    </span>
+                    <span class="streak-badge" id="userStreak">
+                        🔥 <span id="streakCount">0</span>
+                    </span>
+                </div>
+                
+                <button class="btn btn-outline" id="loginBtn" onclick="app.showModal('login')">
+                    Sign In
+                </button>
+                <button class="btn btn-primary" id="registerBtn" onclick="app.showModal('register')" style="display: none;">
+                    Get Started
+                </button>
+                <button class="btn btn-icon" id="profileBtn" onclick="app.showProfile()" style="display: none;">
+                    👤
+                </button>
+                <button class="btn btn-icon" id="logoutBtn" onclick="app.logout()" style="display: none;">
+                    🚪
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="mainContent">
+        <!-- Content will be dynamically loaded here -->
+    </main>
+
+    <!-- AI Assistant Floating Button -->
+    <button class="ai-assistant-btn" id="aiAssistantBtn" onclick="app.toggleAIAssistant()">
+        🤖
+        <span class="ai-badge">AI Helper</span>
+    </button>
+
+    <!-- AI Assistant Panel -->
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-panel-header">
+            <h3>🤖 AI Learning Assistant</h3>
+            <button class="close-btn" onclick="app.toggleAIAssistant()">×</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-message ai-bot">
+                Hi! I'm your AI learning assistant. Ask me anything about your current lesson!
+            </div>
+        </div>
+        <div class="ai-input-area">
+            <input type="text" id="aiInput" placeholder="Ask a question about your lesson..." onkeypress="if(event.key==='Enter')app.sendAIMessage()">
+            <button class="btn btn-primary" onclick="app.sendAIMessage()">Send</button>
+        </div>
+    </div>
+
+    <!-- Modal Container -->
+    <div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this)app.hideModal()">
+        <div class="modal" id="modalContent">
+            <!-- Modal content will be dynamically loaded -->
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <p>Loading...</p>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

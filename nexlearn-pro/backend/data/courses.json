@@ -1,0 +1,104 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "Python for Beginners - Complete Course",
+      "playlistId": "PLsyeobzWxl7poL9JTVyndKe62ieoN-MZ3",
+      "track": "Programming",
+      "level": "Beginner",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/YYXdXT2l-Gg/hqdefault.jpg",
+      "description": "Learn Python programming from scratch with hands-on examples"
+    },
+    {
+      "id": "2",
+      "title": "JavaScript Full Course",
+      "playlistId": "PLlasXju8T4BOHkTDU-gWNhGeGn0g5EjvV",
+      "track": "Web Development",
+      "level": "Beginner",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/hKB-YGFb3YI/hqdefault.jpg",
+      "description": "Master JavaScript with this comprehensive course"
+    },
+    {
+      "id": "3",
+      "title": "Cyber Security Fundamentals",
+      "playlistId": "PLBf0hzazHTGOEuhPQSn_qEj8_Qk1GY4Ml",
+      "track": "Cyber Security",
+      "level": "Beginner",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/WpF4uR5nBbE/hqdefault.jpg",
+      "description": "Introduction to cybersecurity concepts and practices"
+    },
+    {
+      "id": "4",
+      "title": "Machine Learning A-Z",
+      "playlistId": "PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe",
+      "track": "AI & Machine Learning",
+      "level": "Intermediate",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/GwIo3gDZCVQ/hqdefault.jpg",
+      "description": "Complete machine learning course with Python"
+    },
+    {
+      "id": "5",
+      "title": "Networking Basics",
+      "playlistId": "PLxi9MM4zbBO4HuixVWfVTTdVA5vZ0Hpkl",
+      "track": "Networking",
+      "level": "Beginner",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/qiXRrAa0xBU/hqdefault.jpg",
+      "description": "Learn networking fundamentals"
+    },
+    {
+      "id": "6",
+      "title": "React JS Complete Course",
+      "playlistId": "PLC9yBmr_0RiOe-RwZNzKkHM2zvBe2JuBB",
+      "track": "Web Development",
+      "level": "Intermediate",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "description": "Build modern web apps with React"
+    },
+    {
+      "id": "7",
+      "title": "Advanced Python Programming",
+      "playlistId": "PLsyeobzWxl7pq3xjoVmSCYWAMjnExtnmS",
+      "track": "Programming",
+      "level": "Advanced",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/H1elmMBnykA/hqdefault.jpg",
+      "description": "Deep dive into advanced Python concepts"
+    },
+    {
+      "id": "8",
+      "title": "Ethical Hacking Course",
+      "playlistId": "PL0125AB7F782CA9B7",
+      "track": "Cyber Security",
+      "level": "Intermediate",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/3Kq1M_ifuw0/hqdefault.jpg",
+      "description": "Learn ethical hacking and penetration testing"
+    },
+    {
+      "id": "9",
+      "title": "Deep Learning Specialization",
+      "playlistId": "PLkDaE6sCZn6Ec-XTbcX1uRg2_u4xOEky0",
+      "track": "AI & Machine Learning",
+      "level": "Advanced",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/CS4cs9xVecg/hqdefault.jpg",
+      "description": "Master deep learning and neural networks"
+    },
+    {
+      "id": "10",
+      "title": "CCNA Networking Course",
+      "playlistId": "PLWjJK7pnY7fNyNxAxwfMRKn_Po0KqvXPp",
+      "track": "Networking",
+      "level": "Intermediate",
+      "language": "English",
+      "thumbnail": "https://i.ytimg.com/vi/rvTtViAXE84/hqdefault.jpg",
+      "description": "Prepare for CCNA certification"
+    }
+  ]
+}
